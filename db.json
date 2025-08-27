@@ -1,0 +1,74 @@
+{
+  "plants": [
+    {
+      "id": "2",
+      "name": "Cactus Plant",
+      "image": "https://www.thespruce.com/thmb/Yl2rOmWKj-gMa7c6Hi04o3UcjCU=/600x400/how-to-grow-cactus-1902954-04-d5f8940f124a4ac3abce5369f316830a.jpg",
+      "price": 25.98,
+      "soldOut": true
+    },
+    {
+      "id": "3",
+      "name": "Abelia Plant",
+      "image": "https://www.thespruce.com/thmb/vOlwMCmMlotN46efo3Oo0BbpGV8=/600x400/abelia-growing-guide-5216289-hero-bcca3a9260ae44109c507904c233de62.jpg",
+      "price": 32.99,
+      "soldOut": false
+    },
+    {
+      "id": "4",
+      "name": "Philodendron",
+      "image": "https://www.thespruce.com/thmb/9S2zD7Fa2_-y3g6VIEHfL-5b7w8=/600x400/grow-philodendron-houseplants-1902768-06-a9bdf1c387414f05a6ac3176bdb4115e.jpg",
+      "price": 45,
+      "soldOut": true
+    },
+    {
+      "id": "5",
+      "name": "Snake Plant",
+      "image": "https://www.thespruce.com/thmb/un1pY2DAldWETjVwilpBZH7qqAo=/600x400/snake-plant-care-overview-1902772-04-d3990a1d0e1d4202a824e929abb12fc1.jpg",
+      "price": 15.5,
+      "soldOut": false
+    },
+    {
+      "id": "6",
+      "name": "Spider Plant",
+      "image": "https://www.thespruce.com/thmb/Flz4n5g89xeE4UUn7rUIn0vvb7Q=/600x400/cleome-flower-spider-1315709-hero-15fca9274628400eb5b4c378a38bacc1.jpg",
+      "price": 12.75,
+      "soldOut": false
+    },
+    {
+      "id": "7",
+      "name": "Peace Lily",
+      "image": "https://www.thespruce.com/thmb/1mZpc4AX00aFjUdu1iRdX1ytbhE=/600x400/grow-peace-lilies-1902767-hero-recirc-7ec6bbb2012b4a56ac312cea84e07e04.jpg",
+      "price": 22.5,
+      "soldOut": false
+    },
+    {
+      "id": "8",
+      "name": "Fiddle Leaf Fig",
+      "image": "https://www.thespruce.com/thmb/b9AXXrVfDx9PYAHz0kLpoxHZFM8=/600x400/grow-fiddle-leaf-fig-indoors-1902756-hero-feca31e64e91430794e2bdcc9fa1e901.jpg",
+      "price": 55,
+      "soldOut": false
+    },
+    {
+      "id": "9",
+      "name": "Monstera Deliciosa",
+      "image": "https://www.thespruce.com/thmb/oifrR9TW1beeuZv_v5a2bFqKpeU=/600x400/monstera-dubia-plant-profile-5186011-hero-0d922b5394554f18b6b5abb8722f8078.jpg",
+      "price": 40,
+      "soldOut": false
+    },
+    {
+      "id": "10",
+      "name": "Rubber Plant",
+      "image": "https://www.thespruce.com/thmb/gsGqMbgTzCZc9K03G6iY_ZzRE8Y=/600x400/grow-rubber-plant-ficus-indoors-1902755--01-01-196969b3635e435b9d3b623d3d5a732f.jpg",
+      "price": 30,
+      "soldOut": true
+    },
+    {
+      "id": "266c",
+      "name": "mimosa pudica",
+      "image": "https://cdn.britannica.com/15/120815-050-D62D1A06/plant.jpg?w=300",
+      "price": 28,
+      "soldOut": false
+    }
+  ]
+}
