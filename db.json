@@ -69,6 +69,13 @@
       "image": "https://cdn.britannica.com/15/120815-050-D62D1A06/plant.jpg?w=300",
       "price": 28,
       "soldOut": false
+    },
+    {
+      "id": "499b",
+      "name": "cannabis Sativa",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRloDTjm0jUIC4CyBoPEs70wW9dZW_Lh2gA3yvbG45kS9G92MLVbCEi6B8rhAlRnPvNYMjiEHYKCs8-gh3lCw5i5Q",
+      "price": 20,
+      "soldOut": false
     }
   ]
 }
